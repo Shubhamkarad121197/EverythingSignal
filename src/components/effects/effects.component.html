@@ -1,1 +1,9 @@
-<p>effects works!</p>
+<div>
+    <h1>Effect in Angular</h1>
+
+    <input type="text" placeholder="Enter first Name"  (input)="changeFormValue($event,fName)">
+    <input type="text" placeholder="Enter middleName " (input)="changeFormValue($event,mName)">
+     <input type="text" placeholder="Enter last Name " (input)="changeFormValue($event,lName)">
+
+     <h3>{{fullName()}}</h3>
+</div>
