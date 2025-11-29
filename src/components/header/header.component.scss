@@ -1,0 +1,12 @@
+.headerClass{
+    display: flex;
+    list-style: none;
+    gap: 2em;
+    background-color: #5938e8;
+    color:#fff;
+    padding: 10px;
+
+}
+.headerClass>li{
+    cursor: pointer;
+}

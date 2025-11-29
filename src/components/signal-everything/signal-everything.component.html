@@ -1,0 +1,20 @@
+<div>
+  <h1>Hello We are Learning {{ courseName() }} {{topic()}}</h1>
+
+  <ul>
+    <input type="text" [(ngModel)]="cityName">
+    <button (click)="addCity()">Add New City</button>
+    <button (click)="changeArray()">Change Array</button>
+    <li>{{ cityList() }}</li>
+    <input type="text" placeholder="Enter Your Name" (input)="changeFormValues($event,'name')">
+    <input type="text" placeholder="Enter Your age" (input)="changeFormValues($event,'age')">
+    <input type="text" placeholder="Enter Your Designation"(input)="changeFormValues($event,'designation')">
+    
+    
+    
+    <li>{{employeeObj()|json}}</li>
+
+  </ul>
+  <button (click)="changeCourse()">Change Course</button>
+
+</div>

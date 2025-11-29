@@ -1,0 +1,12 @@
+<div>
+    <h1>Computed  Signal</h1>
+    <ul>
+    <input type="text" placeholder="Enter Your first Name" (change)="updateFName($event)">
+    <input type="text" placeholder="Enter Your Middle Name" (change)="updateMName($event)">
+    <input type="text" placeholder="Enter Your Last Name" (change)="updateLName($event)">
+    </ul>
+    <ul>
+        {{fullName()}}
+    </ul>
+   
+</div>
